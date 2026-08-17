@@ -64,7 +64,7 @@ jobs:
       #    `npm publish`. The package's prepublishOnly hook runs the
       #    build, so dist/ is always fresh.
       - name: Create Release PR or Publish to npm
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           publish: pnpm release
           version: pnpm version
